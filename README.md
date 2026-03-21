@@ -16,6 +16,8 @@
 
 Draft contracts, review agreements, answer compliance questions, and navigate startup legal matters — all grounded in Indian statutes. Built for founders who can't afford a full-time legal team but still need to move fast and stay compliant.
 
+> **1/ many AI tools that will help founders build and run a 20X company.**
+
 ## What It Does
 
 - **Draft 10+ document types** — NDA, MSA, SOW, MOU, Employment Agreement, Freelancer Agreement, Advisory Agreement, Term Sheet, SAFE Note (India-adapted with CCPS), ESOP Grant Letters
