@@ -170,17 +170,156 @@ Each clause below is a composable module. Copy, adapt the bracketed placeholders
 
 ---
 
+## 12. Notices
+
+### Standard Clause
+
+> **Notices.** Any notice, demand, or other communication under this Agreement shall be in writing and shall be deemed duly given: (a) when delivered personally, upon delivery; (b) when sent by registered post or a reputed courier service, on the 3rd (third) business day after despatch; or (c) when sent by e-mail to the address specified below, upon receipt of a delivery confirmation or, absent an automated failure notification, at the expiry of 24 (twenty-four) hours from despatch. Notices shall be addressed to the parties at the addresses set out below (or such other address as a Party may notify in accordance with this clause):
+>
+> | | Party A | Party B |
+> |---|---|---|
+> | Attention | [NAME, DESIGNATION] | [NAME, DESIGNATION] |
+> | Address | [ADDRESS] | [ADDRESS] |
+> | E-mail | [EMAIL] | [EMAIL] |
+
+**Usage**: Include in every agreement of more than trivial value. E-mail-only notice is acceptable for low-value commercial contracts; for termination, breach, and indemnity notices, require e-mail plus registered post/courier.
+
+---
+
+## 13. Assignment
+
+### Standard Clause (Consent Required, with Affiliate/Acquisition Carve-Out)
+
+> **Assignment.** Neither Party shall assign, novate, or otherwise transfer this Agreement or any of its rights or obligations hereunder without the prior written consent of the other Party, which consent shall not be unreasonably withheld or delayed; provided that either Party may assign this Agreement without consent: (a) to an Affiliate; or (b) in connection with a merger, amalgamation, or sale of all or substantially all of its assets or business, subject to written notice to the other Party and the assignee agreeing in writing to be bound by this Agreement. Any purported assignment in violation of this clause shall be void.
+
+**Usage**: Include in every commercial agreement. Strike the carve-out (b) where counterparty identity is essential (e.g., a key-person consulting deal). For startups, always preserve the merger/asset-sale carve-out — an anti-assignment clause without it can hold up an acquisition.
+
+---
+
+## 14. Payment, Taxes (GST / TDS)
+
+### Standard Clause
+
+> **Payment and Taxes.** (a) All amounts payable under this Agreement are stated exclusive of Goods and Services Tax, which shall be charged additionally at the prevailing rate against a valid tax invoice compliant with the GST law (including the supplier's GSTIN, SAC/HSN code, and place of supply).
+>
+> (b) Invoices shall be raised [monthly in arrears / on milestone completion] and shall be payable within [15/30] days of receipt of a valid invoice, by bank transfer to the account designated in writing by the payee.
+>
+> (c) The payer shall deduct tax at source at the applicable rate under the Income Tax Act, 1961 and shall furnish the corresponding TDS certificate (Form 16A) within the statutory timeline. Amounts so deducted and deposited shall be treated as payment to the payee.
+>
+> (d) Any amount not paid when due shall bear interest at [1.5]% per month from the due date until actual payment, without prejudice to the payee's other rights, including suspension of services after [7] days' written notice of non-payment.
+
+**Usage**: Include in every fee-bearing agreement. Common TDS rates: Section 194J — 10% professional fees (2% for technical services); Section 194C — 1% (individual/HUF) or 2% (others) for works contracts. If the supplier is an unregistered MSME or GST-unregistered, adapt sub-clause (a). If the vendor is a Udyam-registered MSME, note the 45-day statutory payment ceiling (Section 15, MSMED Act, 2006) — a longer contractual credit period is unenforceable beyond 45 days.
+
+---
+
+## 15. Tiered Dispute Resolution (Negotiation → Mediation → Arbitration)
+
+### Standard Clause
+
+> **Dispute Resolution.** (a) In the event of any dispute arising out of or in connection with this Agreement, the Parties shall first attempt to resolve the dispute through good-faith negotiation between senior representatives of each Party, within 30 (thirty) days of a written dispute notice.
+>
+> (b) If the dispute is not resolved by negotiation, the Parties shall refer it to mediation administered in accordance with the Mediation Act, 2023, to be concluded within 60 (sixty) days of reference.
+>
+> (c) If the dispute remains unresolved, it shall be finally resolved by arbitration in accordance with Clause [2] (Arbitration).
+>
+> (d) Nothing in this clause prevents either Party from seeking urgent interim or injunctive relief from a court of competent jurisdiction under Section 9 of the Arbitration and Conciliation Act, 1996.
+
+**Usage**: Use for relationship-heavy contracts (MSA, SHA, founders' agreements) where preserving the relationship matters. Note: the Commercial Courts Act, 2015 already mandates pre-institution mediation for commercial suits where no urgent relief is sought. Keep sub-clause (d) always — without it, a party may be unable to get an urgent injunction.
+
+---
+
+## 16. Data Protection (DPDP Act) — Processor Clause
+
+### Standard Clause (Counterparty Processes Personal Data on Your Behalf)
+
+> **Data Protection.** (a) Where the [Service Provider/Vendor] processes personal data on behalf of the [Client/Company] in connection with this Agreement, the [Client/Company] shall be the "Data Fiduciary" and the [Service Provider/Vendor] shall be a "Data Processor" for the purposes of the Digital Personal Data Protection Act, 2023 ("**DPDP Act**").
+>
+> (b) The Data Processor shall: (i) process personal data only on the documented instructions of the Data Fiduciary and solely for the purposes of this Agreement; (ii) implement reasonable security safeguards to prevent personal data breach; (iii) notify the Data Fiduciary without undue delay, and in any event within [48] hours, of any personal data breach; (iv) not engage any sub-processor without the Data Fiduciary's prior written consent; (v) delete or return all personal data upon termination of this Agreement or upon the Data Fiduciary's instruction, save as required by law; and (vi) assist the Data Fiduciary in responding to requests of Data Principals and to directions of the Data Protection Board of India.
+>
+> (c) Each Party shall comply with the DPDP Act and the rules notified thereunder to the extent applicable to its role.
+
+**Usage**: Include whenever the counterparty will touch personal data of the company's users, employees, or customers. The DPDP Act places obligations (and penalties up to INR 250 crore) on the Data Fiduciary even for processor failures — the fiduciary must bind processors by contract. Flag that DPDP Rules were notified in stages; verify current status.
+
+---
+
+## 17. Representations and Warranties (Mutual, General)
+
+### Standard Clause
+
+> **Representations and Warranties.** Each Party represents and warrants to the other that: (a) it is duly incorporated/constituted and validly existing under the laws of India (or, for individuals, is of sound mind and competent to contract under Section 11 of the Indian Contract Act, 1872); (b) it has full power and authority to execute and perform this Agreement, and the person signing on its behalf is duly authorised; (c) the execution and performance of this Agreement does not and will not violate any law, its constitutional documents, or any agreement binding on it; (d) it holds all consents, licences, and registrations necessary to perform its obligations; and (e) it is not insolvent, and no insolvency, winding-up, or corporate insolvency resolution proceedings under the Insolvency and Bankruptcy Code, 2016 have been initiated or, to its knowledge, threatened against it.
+
+**Usage**: Include in every commercial agreement of substance. For investment documents (SSA), this general clause is NOT sufficient — use the full warranty schedule in the SSA template instead.
+
+---
+
+## 18. Publicity / Use of Name
+
+### Standard Clause (Consent-Based)
+
+> **Publicity.** Neither Party shall issue any press release or public announcement, or use the other Party's name, logo, or trademarks in any marketing or promotional material, without the other Party's prior written consent, except that the [Service Provider] may include the [Client]'s name and logo in its customer lists and marketing materials in a factual manner, without disclosing any Confidential Information, unless the [Client] withdraws such permission in writing.
+
+**Usage**: Default to consent-based. The carve-out for customer-list use is the standard service-provider ask; strike it when acting for the client. In investment documents, prohibit investor announcement of the round before mutual sign-off.
+
+---
+
+## 19. Boilerplate Pack (Severability, Waiver, Entire Agreement, Amendment, Counterparts, Relationship)
+
+### Standard Clauses
+
+> **Severability.** If any provision of this Agreement is held to be illegal, invalid, or unenforceable, that provision shall be severed, and the remaining provisions shall continue in full force. The Parties shall negotiate in good faith a valid replacement provision that most closely reflects the original intent.
+>
+> **Waiver.** No failure or delay by either Party in exercising any right shall operate as a waiver thereof. A waiver is effective only if in writing and signed by the waiving Party, and applies only to the specific instance for which it is given.
+>
+> **Entire Agreement.** This Agreement, together with its Schedules, constitutes the entire agreement between the Parties with respect to its subject matter and supersedes all prior agreements, understandings, and communications, whether written or oral. Neither Party has relied on any representation not recorded herein.
+>
+> **Amendment.** No amendment to this Agreement shall be effective unless made in writing and signed by authorised representatives of both Parties.
+>
+> **Counterparts.** This Agreement may be executed in counterparts, including by electronic signature valid under the Information Technology Act, 2000, each of which shall be deemed an original and all of which together constitute one instrument.
+>
+> **Relationship of Parties.** The Parties are independent contractors. Nothing in this Agreement creates any partnership, joint venture, agency, or employment relationship between them, and neither Party may bind the other.
+
+**Usage**: Include the full pack in every full-form agreement; it costs half a page and prevents a family of disputes. The "Entire Agreement" clause supersedes prior NDAs unless carved out — if a prior NDA must survive, say so expressly.
+
+---
+
+## 20. Anti-Bribery and Compliance with Law
+
+### Standard Clause
+
+> **Anti-Bribery and Compliance.** Each Party shall comply with all applicable laws in performing this Agreement, including the Prevention of Corruption Act, 1988. Neither Party shall, directly or indirectly, offer, promise, give, or authorise any bribe, kickback, or other improper payment or advantage to any person, including any public servant, to obtain or retain business or any improper advantage in connection with this Agreement. Breach of this clause is a material breach entitling the non-breaching Party to terminate this Agreement immediately without liability.
+
+**Usage**: Include in vendor agreements, agreements with government-facing scope, and any contract with a foreign counterparty (whose home anti-corruption laws — FCPA, UK Bribery Act — may reach the Indian party through the contract).
+
+---
+
+## 21. Audit Rights
+
+### Standard Clause
+
+> **Audit.** During the term of this Agreement and for [1] year thereafter, the [Client] may, upon [15] days' prior written notice and no more than [once] in any 12-month period, audit the [Vendor]'s records directly relating to the services and fees under this Agreement, during business hours and subject to the [Vendor]'s reasonable confidentiality and security requirements. The [Client] shall bear its own audit costs, unless the audit reveals an overcharge exceeding [5]% for the audited period, in which case the [Vendor] shall reimburse the reasonable audit costs and refund the overcharge within [30] days.
+
+**Usage**: Include in vendor/supplier agreements, data-processing arrangements (pair with Clause 16), and T&M billing engagements. Resist unlimited-frequency audit rights when acting for the vendor.
+
+---
+
 ## Clause Combination Guide
 
 For quick assembly, here are the recommended clauses per agreement type:
 
 | Agreement Type | Recommended Clauses |
 |---------------|-------------------|
-| NDA | 1 (Governing Law), 6 (Confidentiality), 11 (Stamp Duty) |
-| MSA | 1 or 2, 3, 4, 5, 6, 7, 8, 10, 11 |
+| NDA | 1 (Governing Law), 6 (Confidentiality), 11 (Stamp Duty), 12 (Notices), 19 (Boilerplate pack) |
+| MSA | 1 or 2 (or 15 tiered), 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 16 (if personal data), 18, 19, 20 |
 | SOW (under MSA) | Reference parent MSA clauses; add project-specific terms only |
-| Employment | 1, 6, 7, 8, 9 (during-term only), 10, 11 |
-| Freelancer | 1 or 2, 3, 4, 6, 7, 8, 10, 11 |
-| Advisory | 1, 6, 7, 8, 10, 11 |
+| SLA (addendum) | Inherits MSA clauses; add service levels + credits only |
+| Employment | 1, 6, 7, 8, 9 (during-term only), 10, 11, 19 |
+| Offer Letter | Keep short — no clause pack; terms follow in Employment Agreement |
+| Freelancer / Consultant | 1 or 2, 3, 4, 6, 7, 8, 10, 11, 12, 14, 19 |
+| Advisory | 1, 6, 7, 8, 10, 11, 19 |
+| Vendor / Supplier | 1 or 2, 3, 4, 5, 6, 11, 12, 13, 14, 16, 19, 20, 21 |
+| Founders' Agreement | 1, 2 (arbitration), 6, 7 (to company), 8, 11, 12, 19 |
 | Term Sheet | 1 (non-binding note), 6 |
-| SHA/SSA | 1 or 2, 3, 4, 6, 10, 11 |
+| SHA | 2 (institutional for cross-border), 6, 11, 12, 13, 19; substantive rights per SHA template |
+| SSA | 2, 6, 11, 12, 19; warranties/indemnities per SSA template (Clause 17 is NOT sufficient) |
+| IP Assignment Deed | 1, 11 (flag conveyance duty), 19; operative terms per template |
+| ESOP Scheme + Grant | Corporate documents — governed by scheme terms; 1 only |
