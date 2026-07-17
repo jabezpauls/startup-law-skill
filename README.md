@@ -6,9 +6,9 @@
   <p align="center">
     <a href="#install"><img src="https://img.shields.io/badge/Claude_Code-skill-blueviolet?style=flat-square" alt="Claude Code Skill"></a>
     <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-green.svg?style=flat-square" alt="MIT License"></a>
-    <a href="#coverage"><img src="https://img.shields.io/badge/Statutes-7+_Indian_Acts-orange?style=flat-square" alt="Statutes"></a>
-    <a href="#whats-inside"><img src="https://img.shields.io/badge/Templates-10_documents-blue?style=flat-square" alt="Templates"></a>
-    <a href="#whats-inside"><img src="https://img.shields.io/badge/Clauses-11_composable-teal?style=flat-square" alt="Clauses"></a>
+    <a href="#coverage"><img src="https://img.shields.io/badge/Statutes-10+_Indian_Acts-orange?style=flat-square" alt="Statutes"></a>
+    <a href="#whats-inside"><img src="https://img.shields.io/badge/Templates-18_documents-blue?style=flat-square" alt="Templates"></a>
+    <a href="#whats-inside"><img src="https://img.shields.io/badge/Clauses-21_composable-teal?style=flat-square" alt="Clauses"></a>
   </p>
 </p>
 
@@ -20,23 +20,32 @@ Draft contracts, review agreements, answer compliance questions, and navigate st
 
 ## What It Does
 
-- **Draft 10+ document types** — NDA, MSA, SOW, MOU, Employment Agreement, Freelancer Agreement, Advisory Agreement, Term Sheet, SAFE Note (India-adapted with CCPS), ESOP Grant Letters
-- **Review any contract** — structured red/yellow/green flag analysis with specific clause rewrites
+- **Draft 18 document types** — NDAs (mutual/one-way), MSA, SOW, SLA, Freelancer, Vendor/Supplier, Offer Letter, Employment, Advisory, Internship, Founders' Agreement, IP Assignment Deed, ESOP Scheme + Grant Letter, Term Sheet, SAFE Note (India-adapted with CCPS), Convertible Note, SHA, SSA
+- **Enforce a drafting quality gate** — placeholder resolution, defined-term consistency, Section 27 / Section 74 enforceability screen, execution and stamp-duty checklist on every draft
+- **Review any contract** — 15 red-flag patterns with structured red/yellow/green analysis and paste-ready redlines
 - **Answer Indian law questions** — Companies Act 2013, FEMA, DPDP Act 2023, Indian Contract Act, IP laws, GST, with section numbers cited
-- **Startup-specific guidance** — DPIIT registration, angel tax (Section 56(2)(viib)), 80IAC exemption, cap table, founder vesting, SHA/SSA structuring
+- **Startup-specific guidance** — DPIIT registration, 80-IAC exemption, ESOP mechanics (Rule 12), cap table, founder reverse-vesting, priced-round structuring (Term Sheet → SSA + SHA → AoA)
 
 ## What's Inside
 
 ```
-india-corp-law/
-├── SKILL.md                              # Core instructions (257 lines)
+startup-law-skill/
+├── SKILL.md                              # Core instructions: workflows, quality gate, law Q&A domains
 └── references/
-    ├── document-templates.md             # 10 ready-to-use templates with [PLACEHOLDER] fields
-    ├── clause-library.md                 # 11 composable Indian law clauses
+    ├── templates/
+    │   ├── _conventions.md               # Placeholder rules, document anatomy, execution checklist
+    │   ├── nda.md                        # Mutual + one-way NDA
+    │   ├── commercial-services.md        # MSA, SOW, SLA, Freelancer, Vendor/Supplier
+    │   ├── employment.md                 # Offer Letter, Employment, Advisory, Internship
+    │   ├── founders-and-equity.md        # Founders' Agreement, IP Assignment Deed, ESOP Scheme + Grant
+    │   └── fundraising.md                # Term Sheet, SAFE (CCPS), Convertible Note, SHA, SSA
+    ├── clause-library.md                 # 21 composable Indian law clauses + combination guide
     ├── compliance-calendar.md            # MCA/ROC/GST filing deadlines + penalties
-    ├── risk-flags.md                     # 10 red-flag patterns for contract review
+    ├── risk-flags.md                     # 15 red-flag patterns for contract review
     └── jurisdiction-guide.md             # Courts, arbitration, stamp duty (5 states), FEMA
 ```
+
+Every template ships with a header block — purpose, key statutes, stamp duty & execution requirements, and drafting notes flagging the known traps (Section 27 non-competes, FEMA put options, Rule 12 ESOP eligibility, MSMED 45-day payments, IP-deed conveyance duty).
 
 ## Install
 

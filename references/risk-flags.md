@@ -1,6 +1,6 @@
 # Risk Flags — Contract Review Patterns
 
-When reviewing any contract, scan for these 10 red-flag patterns. For each flag found, report: the clause reference, the specific problematic language, why it is dangerous, and the recommended fix.
+When reviewing any contract, scan for these 15 red-flag patterns. For each flag found, report: the clause reference, the specific problematic language, why it is dangerous, and the recommended fix.
 
 ---
 
@@ -136,6 +136,56 @@ Also exclude indirect, consequential, and punitive damages explicitly.
 - Use the term "liquidated damages" rather than "penalty"
 - Tie the amount to measurable harm (e.g., percentage of delayed deliverable's value per week, capped at a reasonable total)
 - Add a clause: "The Parties agree that the liquidated damages specified herein represent a genuine pre-estimate of the loss likely to be suffered and are not by way of penalty"
+
+---
+
+## 11. Payment Terms Without Teeth
+
+**Look for**: Invoicing mentioned but no due date; no interest on late payment; no right to suspend services for non-payment; acceptance of deliverables as a precondition to payment with no deemed-acceptance deadline (client can stall forever); payment terms exceeding 45 days where the supplier is a registered MSME.
+
+**Why dangerous**: For a startup on the receiving end, cash-flow death. A client who controls acceptance controls payment. If the supplier is a Udyam-registered MSME, Section 15 of the MSMED Act, 2006 caps the credit period at 45 days regardless of contract terms, and Section 16 imposes compound interest at 3x the RBI bank rate — buyers routinely don't know they're in breach, and must disclose overdue MSME payables in MSME-1 filings.
+
+**Recommended fix**: Fixed due date ([15/30] days of invoice), interest at [1.5]% per month, suspension right after [7] days' notice, deemed acceptance after [15] days of delivery without written rejection, and an MSME check on both sides.
+
+---
+
+## 12. One-Sided Termination Rights
+
+**Look for**: Only one party may terminate for convenience; termination "with immediate effect" for vaguely defined breach with no cure period; termination leaving in-progress work unpaid; broad "termination for change of control" against a startup (kills acquisitions).
+
+**Why dangerous**: Asymmetric exit rights convert a contract into an option held by one side. A no-cure-period clause lets a counterparty manufacture a minor breach to exit. A change-of-control termination right in a key customer or vendor contract is diligence poison in an acquisition or funding round.
+
+**Recommended fix**: Mutual convenience termination with [30] days' notice; cure period of [30] days for material breach (immediate termination only for insolvency, fraud, confidentiality breach); payment for all work performed to the termination date; resist change-of-control triggers or narrow them to competitors of the counterparty.
+
+---
+
+## 13. Missing or Hollow Acceptance Mechanics
+
+**Look for**: Deliverable-based contracts with no defined acceptance procedure, no objective acceptance criteria, unlimited rejection-and-rework cycles, or "acceptance at Client's sole satisfaction."
+
+**Why dangerous**: "Sole satisfaction" is a subjective standard that Indian courts will struggle to police and clients can weaponise to withhold payment indefinitely. Without deemed acceptance, the provider bears open-ended delivery risk; without criteria, every dispute becomes a credibility contest.
+
+**Recommended fix**: Acceptance criteria defined per deliverable in the SOW; written acceptance/rejection with reasons within [15] days, else deemed accepted; productive/commercial use = acceptance; rejection only for material non-conformity with the Specifications; capped rework cycles with a termination-and-refund fallback.
+
+---
+
+## 14. Assignment and Subcontracting Free-for-All (or Total Bar)
+
+**Look for**: Either extreme — "Party A may assign this Agreement to any person at any time" (you may end up bound to an unknown counterparty, even a competitor), or "neither Party may assign this Agreement in any circumstances" with no merger/affiliate carve-out (blocks your own acquisition or group restructuring). Also: unrestricted subcontracting of services you chose the counterparty to perform personally.
+
+**Why dangerous**: Free assignment destroys counterparty selection. A total bar without a merger carve-out gives the counterparty a consent lever (read: renegotiation lever) over your fundraise or exit. Investors' counsel specifically hunt for these in diligence.
+
+**Recommended fix**: Consent-based assignment, "not to be unreasonably withheld," with carve-outs for affiliates and merger/sale-of-business (see clause-library.md Clause 13). Subcontracting only with consent, with the contractor remaining fully liable for subcontractors.
+
+---
+
+## 15. Missing Data-Protection Allocation (DPDP Act)
+
+**Look for**: Any contract where personal data of users, employees, or customers changes hands, with no clause on who is the Data Fiduciary, what the processor may do, breach notification, or deletion on exit. Also: blanket "vendor may use data to improve its services" (secondary-use grab), and cross-border transfer with no reference to notified restrictions.
+
+**Why dangerous**: The DPDP Act, 2023 makes the Data Fiduciary liable for its processors' failures, with penalties up to INR 250 crore. A fiduciary that hasn't contractually bound its processors has an unmanaged statutory exposure. Secondary-use clauses can make the vendor an independent fiduciary of your users' data.
+
+**Recommended fix**: Insert the DPDP processor clause (clause-library.md Clause 16): processing only on documented instructions, security safeguards, [48]-hour breach notification, sub-processor consent, deletion/return on termination. Strike or narrowly define secondary-use rights (anonymised/aggregated only).
 
 ---
 
